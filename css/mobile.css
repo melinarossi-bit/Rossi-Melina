@@ -1,37 +1,41 @@
-@media ( width < 600px) {
+@media (width < 600px) {
 
     body {
         background-image: none;
         background-color: #f8EDBF;
     }
-main {
-    color:#5F6526 ;
-     a {
-    background-color: #5F6526;
-    color: white;
-}
 
-}
+    main {
+        color: #5F6526;
+
+        a {
+            background-color: #5F6526;
+            color: white;
+        }
+
+    }
 
     .actor {
         width: 100%;
     }
 
     .caja-flex {
-       flex-direction: column;
+        flex-direction: column;
     }
-iframe {
-    width: 100%;
-    height: auto;
-}
- .fotos{
-    width: 70%;
- }
 
- .enlace  {
-    background-color: white;
-    color: #5F6526;
-}
+    iframe {
+        width: 100%;
+        height: auto;
+    }
 
- 
+    .fotos {
+        width: 70%;
+    }
+
+    .enlace {
+        background-color: white;
+        color: #5F6526;
+    }
+
+
 }
