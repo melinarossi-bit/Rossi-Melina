@@ -67,3 +67,16 @@ a {
     display: block;
     width: 10%;
 }
+.formulario button {
+    border: solid 3px #5F6526;
+    border-radius: 10px;
+    padding: 5px 5px;
+    color: #5F6526;
+    background-color: transparent;
+    font-family: inherit;
+}
+
+.formulario button:hover {
+    background-color: #5F6526;
+    color: aliceblue;
+}
