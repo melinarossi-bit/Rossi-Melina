@@ -1,0 +1,24 @@
+.confirmacion {
+    text-align: center;
+    padding: 30px;
+}
+.confirmacion a {
+    color: #5F6526;
+}
+
+.confirmacion a:visited {
+    color: #5F6526;
+}
+main{
+   background-color: aliceblue;
+   color: #5F6526;
+   font-size: medium;
+   padding: 5px;
+   /* From https://css.glass */
+background: rgba(255, 255, 255, 0.45);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(6.3px);
+-webkit-backdrop-filter: blur(6.3px);
+border: 1px solid rgba(255, 255, 255, 0.26);
+}
