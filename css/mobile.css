@@ -1,12 +1,11 @@
-@media (max-width: 600px) {
+@media ( width < 600px) {
 
     .actor {
         width: 100%;
     }
 
     .caja-flex {
-        padding: 15px 0px;
-        gap: 15px;
+       flex-direction: column;
     }
 
 }
