@@ -1,8 +1,12 @@
-@media(width < 600px) {
+@media (max-width: 600px) {
 
-    .muestra-celu {
-        display: flex;
-        flex-direction: column;
+    .actor {
+        width: 100%;
     }
-}
 
+    .caja-flex {
+        padding: 15px 0px;
+        gap: 15px;
+    }
+
+}
