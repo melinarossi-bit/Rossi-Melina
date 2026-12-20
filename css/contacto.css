@@ -63,3 +63,7 @@ a {
   font-size:large;
   background-color: #f8EDBF;
 }
+.icono-mensaje {
+    display: block;
+    width: 10%;
+}

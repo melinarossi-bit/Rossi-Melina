@@ -28,11 +28,11 @@
     <main>
         <article>
 <h1 class="titulo">Dejanos tu opinion sobre la pelicula</h1>
-        <a href="mailto:melina.rossi@davinci.edu.ar">
-            <img class="Movimiento" src="../img/sobre.webp" width="10%" alt="Imagen sobre">
-        </a>
+      <a class="icono-mensaje" href="mailto:melina.rossi@davinci.edu.ar">
+    <img class="Movimiento" src="../img/sobre.webp" width="100%" alt="Imagen sobre">
+</a>
         </article>
-        <form class="formulario" action="../confirmacion.html">
+       <form class="formulario" action="confirmacion.html">
             <h2 class="titulo">¡No te pierdas ninguna novedad!</h2>
     <label for="nombre">Ingrese su nombre</label>
     <input required type="text" name="nombre" id="nombre">
@@ -41,12 +41,10 @@
     </label>
     <label for="coreo">Ingrese su correo electronico</label>
     <input required type="text" name="Correo electronico">
-
-    <select required name="Quiero recibir notificaciones" id="notificaciones">
-        <option value="" disabled selected>Quiero recibir notificaciones</option>
-    <option value="si">Si</option>
-    <option value="no">No</option>
-    </select>
+<label for="notificaciones">
+    Quiero recibir notificaciones
+</label>
+<input type="checkbox" name="notificaciones" id="notificaciones">
     <button type="submit">Enviar</button>
 </form>
     </main>
