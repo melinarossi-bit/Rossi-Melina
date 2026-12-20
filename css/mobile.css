@@ -1,5 +1,22 @@
 @media ( width < 600px) {
 
+    body {
+        background-image: none;
+        background-color: #f8EDBF;
+    }
+main {
+    color:#5F6526 ;
+     a {
+    background-color: #5F6526;
+    color: white;
+}
+
+a:hover {
+    background-color: white;
+    color: #5F6526;
+}
+}
+
     .actor {
         width: 100%;
     }
@@ -7,5 +24,5 @@
     .caja-flex {
        flex-direction: column;
     }
-
+ 
 }
