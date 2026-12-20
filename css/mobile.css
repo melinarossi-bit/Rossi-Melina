@@ -11,10 +11,6 @@ main {
     color: white;
 }
 
-a:hover {
-    background-color: white;
-    color: #5F6526;
-}
 }
 
     .actor {
@@ -24,5 +20,18 @@ a:hover {
     .caja-flex {
        flex-direction: column;
     }
+iframe {
+    width: 100%;
+    height: auto;
+}
+ .fotos{
+    width: 70%;
+ }
+
+ .enlace  {
+    background-color: white;
+    color: #5F6526;
+}
+
  
 }
